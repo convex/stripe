@@ -58,7 +58,7 @@
   "devDependencies": {
     "@changesets/changelog-github": "1.0.1",
     "@changesets/cli": "3.1.0",
-    "@clerk/react": "6.20.1",
+    "@clerk/react": "6.21.0",
     "@convex-dev/eslint-plugin": "5.0.1",
     "@edge-runtime/vm": "5.0.0",
     "@eslint/eslintrc": "3.3.7",
